@@ -6,7 +6,7 @@ I build and operate data infrastructure: ingestion pipelines, dimensional models
 and the servers they run on.
 
 Co-founder of **[Aurum Labs](https://www.aurumlabs.tech/)**, where I design and run
-data and AI automation solutions for clients — from server provisioning and
+data and AI automation solutions for clients from server provisioning and
 containerisation through to delivery and ongoing support.
 
 Computer Science undergraduate at Universidade Veiga de Almeida, graduating
