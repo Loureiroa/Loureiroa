@@ -1,30 +1,42 @@
-## Olá! 👋  
-Sou Arthur Loureiro
+## Hi 👋 I'm Arthur Loureiro
 
-### 🚀 Construo soluções em Inteligência Artificial para automação, crescimento e tomada de decisão
+### Data Engineering & Infrastructure
 
-Sou **Co-Fundador da Aurum Labs**, uma empresa focada em **Agentes de IA, automações inteligentes e aplicações estratégicas de IA para negócios**.  
-Atuo como **Gestor de IA**, liderando a concepção, arquitetura e implementação de soluções baseadas em **LLMs, agentes autônomos, pipelines inteligentes e integrações com sistemas reais**.
+I build and operate data infrastructure: ingestion pipelines, dimensional models,
+and the servers they run on.
 
-Minha atuação une **visão de negócio + engenharia de IA**, com foco em:
-- Automação de processos
-- Escala operacional
-- Eficiência decisória
-- Aplicações práticas de IA em ambientes produtivos
+Co-founder of **[Aurum Labs](https://www.aurumlabs.tech/)**, where I design and run
+data and AI automation solutions for clients — from server provisioning and
+containerisation through to delivery and ongoing support.
+
+Computer Science undergraduate at Universidade Veiga de Almeida, graduating
+December 2026.
+
+**What I work with**
+
+- **Pipelines & ETL** — Python, REST APIs, scheduled ingestion
+- **Data modelling** — PostgreSQL, star and constellation schemas, Medallion architecture
+- **Infrastructure** — Docker, Linux VPS, service orchestration
+- **AI systems** — LLM integrations, autonomous agents, workflow automation
+- **Learning next** — dbt, Airflow, DuckDB
 
 ---
 
-🔗 **Conecte-se comigo:**  
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/loureiro09/)
+📍 Rio de Janeiro, Brazil · 🇵🇹 EU citizen (Portugal)  
+📧 contato.loureiroa@gmail.com
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/loureiro09/)
 
 ---
 
-## 🧠 Stack de Inteligência Artificial & Tecnologia
+## 🛠️ Stack
 
 <div style='display: inline_block'><br/>
-
 <img src='https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white'>
-<img src='https://img.shields.io/badge/AI_Agents-5A29E4?style=for-the-badge&logo=robotframework&logoColor=white'>
-<img src='https://img.shields.io/badge/Automation-FF6F00?style=for-the-badge&logo=zapier&logoColor=white'>
-
+<img src='https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white'>
+<img src='https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=amazondynamodb&logoColor=white'>
+<img src='https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white'>
+<img src='https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black'>
+<img src='https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white'>
+<img src='https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white'>
 </div>
