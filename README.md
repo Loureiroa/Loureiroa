@@ -4,7 +4,7 @@
 
 <p align="right"><b>English</b> · <a href="./README.pt-BR.md">Português</a></p>
 
-Computer Science student at **Universidade Veiga de Almeida** and DataCamp-certified **Associate Data Engineer in SQL**. At **[Aurum Labs](https://www.aurumlabs.tech/)**, I deliver AI infrastructure and automated customer support for clients, from Linux server set-up to system integration via APIs. I write advanced SQL, apply Python to data pipelines and build ETL projects on PostgreSQL.
+Computer Science student at **Universidade Veiga de Almeida** and DataCamp-certified **Associate Data Engineer in SQL**. At **[Aurum Labs](https://ia.agencyaurumlabs.com.br/)**, I deliver AI infrastructure and automated customer support for clients, from Linux server set-up to system integration via APIs. I write advanced SQL, apply Python to data pipelines and build ETL projects on PostgreSQL.
 
 **Currently:** studying Computer Science and delivering AI and automation infrastructure at Aurum Labs.
 
